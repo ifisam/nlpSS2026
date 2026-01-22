@@ -1,0 +1,35 @@
+[
+  {
+    "date": "TBA",
+    "topic": "Prerequisites and Guidelines",
+    "notes": "/lectures/01_Prerequisites_and_Guidelines.pdf",
+    "readings": "Course logistics; exam structure; literature overview",
+    "videoId": "",
+    "tags": [
+      "orientation"
+    ],
+    "type": "lecture"
+  },
+  {
+    "date": "TBA",
+    "topic": "Instruction: Object-Oriented Programming in NLP",
+    "notes": "",
+    "readings": "TBA",
+    "videoId": "",
+    "tags": [
+      "tooling"
+    ],
+    "type": "lecture"
+  },
+  {
+    "date": "TBA",
+    "topic": "Guest Lecture 1 (Surprise)",
+    "notes": "",
+    "readings": "TBA",
+    "videoId": "",
+    "tags": [
+      "guest"
+    ],
+    "type": "guest"
+  }
+]
