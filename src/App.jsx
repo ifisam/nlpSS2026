@@ -83,7 +83,7 @@ export default function App() {
         <Section id="project" title="Project">
           <div className="space-y-3">
             <p className="text-sm">
-              Placeholder. A standard NLP project track: proposal → milestone → final report + short presentation.
+              A standard NLP project track: proposal → milestone → final report + short presentation.
             </p>
             <div className="grid gap-4 sm:grid-cols-3">
               {[
@@ -100,7 +100,7 @@ export default function App() {
 
             <div className="mt-6 flex flex-col items-center">
               <img
-                src="/images/xkcd_data.png"
+                src={`${import.meta.env.BASE_URL}images/xkcd_data.png`}
                 alt="xkcd comic about data quality"
                 className="max-w-full rounded-lg border border-slate-200 shadow-sm"
               />
